@@ -1,0 +1,2 @@
+# Uses Python standard library only (Tkinter + SQLite + CSV).
+# No pip installation is required.
